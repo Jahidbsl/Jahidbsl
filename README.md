@@ -20,8 +20,8 @@ I'm a **Full-Stack Developer** who loves building modern, scalable web applicati
 
 ### 📊 My GitHub Languages
 <!-- LANGUAGES:START -->
-- **JavaScript:** 62.8%
-- **CSS:** 17.7%
+- **JavaScript:** 62.9%
+- **CSS:** 17.6%
 - **Blade:** 8.8%
 - **PHP:** 8.6%
 - **HTML:** 1.4%
